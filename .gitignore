@@ -1,0 +1,25 @@
+# --- Privacy: never commit account data, photos, or browser state ---
+data/
+exports/
+sample-data/
+amazon-profile/
+purge_logs/
+*.sqlite3
+*.db
+catalogue*.json
+amazon_probe_*.json
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

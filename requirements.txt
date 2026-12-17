@@ -1,0 +1,5 @@
+Pillow>=10
+numpy>=1.26
+pillow-heif>=0.18
+# Optional, only for the Amazon web harvester / assisted purge:
+# playwright>=1.40

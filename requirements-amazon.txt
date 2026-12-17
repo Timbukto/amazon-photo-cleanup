@@ -1,0 +1,5 @@
+# Optional: only needed for the Amazon web scripts (amazon_probe.py,
+# amazon_trash_api.py, harvest_amazon.py, fetch_previews.py).
+# These scripts drive your installed Microsoft Edge via Playwright
+# (channel="msedge") — no separate browser download is needed on Windows.
+playwright>=1.40
